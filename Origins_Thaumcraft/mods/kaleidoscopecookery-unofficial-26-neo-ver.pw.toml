@@ -1,0 +1,13 @@
+name = "KaleidoscopeCookery Unofficial 26 Neo Ver"
+filename = "kaleidoscope_cookery_26.1.2_1.6.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4f3846dd2cb93eb0902f476c61df0f43afe9cb44"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9056940
+project-id = 1705911

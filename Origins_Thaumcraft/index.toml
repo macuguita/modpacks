@@ -215,6 +215,11 @@ hash = "f12f514a9ce9f12ed85983998724c1035b28b3470c5f992efe475f41533eed69"
 metafile = true
 
 [[files]]
+file = "mods/kaleidoscopecookery-unofficial-26-neo-ver.pw.toml"
+hash = "4c29a479e74e5209c20658193e0abab93bc4dbd3d157fc7e2fdc5b4c554101f8"
+metafile = true
+
+[[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "0eb2e237da82592074d19a9ebdd59b1a2709e6573d68e8b5e59e2eecca18b3d8"
 metafile = true
