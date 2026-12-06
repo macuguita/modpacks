@@ -1,0 +1,13 @@
+name = "Even More Origins Keybinds"
+filename = "ExtraKeybinds-1.0-1.20.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "931be3954f57cc6a23346bf936e2a5f970a8026f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5520654
+project-id = 843466

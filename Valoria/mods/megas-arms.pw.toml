@@ -1,0 +1,13 @@
+name = "Mega's Arms"
+filename = "megasarms-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b3ea7bf07563839b3d2586ba6903f395a27343c8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8288129
+project-id = 1497747

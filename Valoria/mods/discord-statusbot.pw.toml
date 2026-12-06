@@ -1,0 +1,13 @@
+name = "Discord Statusbot"
+filename = "Statusbot-20.1-Forge-1.19-1.20.6.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "d36be02192af1cebe5fe1b633583f7b2d12ba3fb"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6810852
+project-id = 610967

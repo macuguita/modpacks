@@ -1,0 +1,13 @@
+name = "Recipes Library"
+filename = "RecipesLibrary-1.20.1-2.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a76348176902021ca1eddef7ff1ceffecf7db8de"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9122504
+project-id = 398351

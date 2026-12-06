@@ -1,0 +1,13 @@
+name = "Medieval Origins Revival"
+filename = "medievalorigins-forge-1.20.1-6.7.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "80be050ab292cd4565f2d475ea0505b54e70ff1e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8172246
+project-id = 897171

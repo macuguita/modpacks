@@ -1,0 +1,13 @@
+name = "ManyIdeas Doors"
+filename = "ManyIdeasDoors-1.20.1-1.2.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1b15b8765cc428aba14ab2fb81d33fa3c4b45283"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9122894
+project-id = 433643
