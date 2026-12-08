@@ -1308,7 +1308,7 @@ metafile = true
 
 [[files]]
 file = "mods/axiom.pw.toml"
-hash = "059a497b3bc326f39e7585eca6021f04e9ce2545c21f00e57e72ef48643148ae"
+hash = "d9aa616577e4fd6824092d7454bdecde6123d607e84156366ca92472a28f35a0"
 metafile = true
 
 [[files]]
