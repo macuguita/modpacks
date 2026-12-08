@@ -1482,10 +1482,6 @@ hash = "95cc6a4e81dad7cdd02cad09a4c39f5cf90f950a68af3bff646f857d78bf791c"
 metafile = true
 
 [[files]]
-file = "mods/fix_error_pmo-1.0.0.jar"
-hash = "0de961a9033147321d9a098122f6418dab067773fca8cd36d3f6e8a3d080f490"
-
-[[files]]
 file = "mods/forgified-fabric-api.pw.toml"
 hash = "62ef7e92478035b77e996189984e4749b2d876ed0a389977a2670a28f105bfd2"
 metafile = true
@@ -1817,6 +1813,10 @@ metafile = true
 [[files]]
 file = "mods/valoria-names-1.0.0.jar"
 hash = "3cbfeb6986bdf16b1a49130b5e80efff9b81acc81c110b8327d4dc4d238df29d"
+
+[[files]]
+file = "mods/valoria_fixes-1.0.0.jar"
+hash = "60cfedd3e8f094e7d6cbb1fce4039d73743df8121261af47eca459fc9d4b73e3"
 
 [[files]]
 file = "mods/vminus.pw.toml"
