@@ -1,0 +1,13 @@
+name = "Plushie Buddies"
+filename = "plushie_buddies-1.0.2.hotfix-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5hoSWfrw/versions/RxnMh3r3/plushie_buddies-1.0.2.hotfix-1.21.1.jar"
+hash-format = "sha512"
+hash = "a9a14e9769e4604b97a9ffafb50c1612f22d2187d91258ca5cf1fe585ca127cbf6d2cea4f5dc8c8d42e6fea0fc64bdf69de92397ccfc21fda4c9ecce4e4740c7"
+
+[update]
+[update.modrinth]
+mod-id = "5hoSWfrw"
+version = "RxnMh3r3"

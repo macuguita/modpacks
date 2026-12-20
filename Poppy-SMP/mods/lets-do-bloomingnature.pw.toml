@@ -1,0 +1,13 @@
+name = "[Let's Do] BloomingNature"
+filename = "letsdo-bloomingnature-fabric-1.1.15.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4Vno77MY/versions/IZKgbWxy/letsdo-bloomingnature-fabric-1.1.15.jar"
+hash-format = "sha512"
+hash = "ae6a451cfc28cb74a3c6ddffb62614dbe721b7633f3998606e238052ac026868fbb6ad8a4e3424db428a8196b9108a240074a3a54322511303af5d0a0a3b1c3d"
+
+[update]
+[update.modrinth]
+mod-id = "4Vno77MY"
+version = "IZKgbWxy"

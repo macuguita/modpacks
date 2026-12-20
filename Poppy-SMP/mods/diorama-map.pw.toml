@@ -1,0 +1,13 @@
+name = "Diorama"
+filename = "diorama-0.15.1+1.21-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kwpTgbCk/versions/OwM2ISNQ/diorama-0.15.1%2B1.21-1.21.1.jar"
+hash-format = "sha512"
+hash = "99a06186eb586bde71a8bca1b39c732cf650415efff0385187347669732f14b11be56ff0fd2165a46daa3ee2e128b882f5e876473ec4a91757eb170931ea827b"
+
+[update]
+[update.modrinth]
+mod-id = "kwpTgbCk"
+version = "OwM2ISNQ"

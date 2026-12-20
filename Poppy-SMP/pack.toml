@@ -1,0 +1,13 @@
+name = "Poppy SMP"
+author = "PW-GUI"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "5cc90764a2d7c3ef29f8f90d13edb25ce2bade2392f913552f6c9cb877987bea"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "1.21.1"

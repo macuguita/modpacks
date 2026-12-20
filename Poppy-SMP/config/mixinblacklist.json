@@ -1,0 +1,10 @@
+{
+  "client": {
+    "mixinClassNames": ["xyz.bluspring.kilt.mixin.compat.modmenu.ModMenuMixin"],
+    "targetClassNames": []
+  },
+  "common": {
+    "mixinClassNames": [],
+    "targetClassNames": []
+  }
+}

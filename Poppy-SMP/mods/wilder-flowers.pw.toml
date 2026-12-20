@@ -1,0 +1,13 @@
+name = "Wilder Flowers"
+filename = "wilderflowers-1.3.1+1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8lUQapTY/versions/bMSMLr1L/wilderflowers-1.3.1%2B1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "c499a4048894b4df3ef75ab83f9b16fc0f30e19877a84d78843bbfad5fd3b45fda0535d0a0696587d76ab6f5c046c9c21869753fed24511a3a03488981360a8c"
+
+[update]
+[update.modrinth]
+mod-id = "8lUQapTY"
+version = "bMSMLr1L"

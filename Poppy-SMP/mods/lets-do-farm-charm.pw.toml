@@ -1,0 +1,13 @@
+name = "[Let's Do] Farm & Charm"
+filename = "letsdo-farm_and_charm-fabric-1.1.31.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HJetCzWo/versions/Si1XB1sv/letsdo-farm_and_charm-fabric-1.1.31.jar"
+hash-format = "sha512"
+hash = "7b8c5eb59f25a54bbf126e62b1fd7a5e17aaed8dfb84e7591bd56c4f9928064a583a9905581be59aee8e14967db7c482e6f084d650fda9fc7504591d6d940f62"
+
+[update]
+[update.modrinth]
+mod-id = "HJetCzWo"
+version = "Si1XB1sv"

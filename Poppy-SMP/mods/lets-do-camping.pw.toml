@@ -1,0 +1,13 @@
+name = "[Let's Do] Camping"
+filename = "letsdo-camping-fabric-2.1.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uJXTNuf0/versions/WSQ0veGX/letsdo-camping-fabric-2.1.7.jar"
+hash-format = "sha512"
+hash = "cc073e0293f5403021173db5040659dfe1c924758fee1e82d3ae9137e6a7b7cc25d9e3a4692493c1167474ae9ccf74a5a947f034a30d11241972cab666f6dacd"
+
+[update]
+[update.modrinth]
+mod-id = "uJXTNuf0"
+version = "WSQ0veGX"

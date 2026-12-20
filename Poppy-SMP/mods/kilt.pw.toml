@@ -1,0 +1,13 @@
+name = "Kilt"
+filename = "Kilt-21.1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/t87XZEqv/versions/TB4HW9dR/Kilt-21.1.21.jar"
+hash-format = "sha512"
+hash = "691036f58aff31fcaef082a63ddf1a856e39566bf4d29d9eb2885ff77df7a4377f33465b2a624689fd73deb786dae21ab05827f93b4fd8d8363052dbb26e7413"
+
+[update]
+[update.modrinth]
+mod-id = "t87XZEqv"
+version = "TB4HW9dR"

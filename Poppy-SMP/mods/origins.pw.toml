@@ -1,0 +1,13 @@
+name = "Origins"
+filename = "Origins-1.13.0-pre.4+mc.1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3BeIrqZR/versions/6LJ1AFwo/Origins-1.13.0-pre.4%2Bmc.1.21.1.jar"
+hash-format = "sha512"
+hash = "5ad65d671d298642425c8b1ed600a023fe1f64668e867785c1a0ac9f818499dbfb6b212bce88204cdaf1ef11894c8a3c2da9f98656ba297adfe5ae281676ec02"
+
+[update]
+[update.modrinth]
+mod-id = "3BeIrqZR"
+version = "6LJ1AFwo"

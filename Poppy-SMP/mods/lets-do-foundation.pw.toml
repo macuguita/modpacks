@@ -1,0 +1,13 @@
+name = "[Let's Do] Foundation"
+filename = "letsdo-foundation-fabric-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fUmGbGfK/versions/Aq46Xr9J/letsdo-foundation-fabric-1.1.2.jar"
+hash-format = "sha512"
+hash = "b410b082e14340a00a5b54cb3059f857db06a724e8333751a0b2e30d27336c0f3990995316cc4a5cefa7b0d5ae869cfb63479ac57b70fed63897b65049e9a9f7"
+
+[update]
+[update.modrinth]
+mod-id = "fUmGbGfK"
+version = "Aq46Xr9J"

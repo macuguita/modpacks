@@ -1,0 +1,13 @@
+name = "Iris Bonk"
+filename = "iris_bonk-1.21.1-0.1.5-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/28XrxART/versions/AU5HpkVY/iris_bonk-1.21.1-0.1.5-fabric.jar"
+hash-format = "sha512"
+hash = "5486c93cd03135f34e4b1706ab26a93b8c537eef6db40b33beccaeebc4617d5fc4c101c9df89850d88319351c79e24c01a8bf20c20169db2a9b776880e98f15b"
+
+[update]
+[update.modrinth]
+mod-id = "28XrxART"
+version = "AU5HpkVY"

@@ -1,0 +1,13 @@
+name = "Asphodel API"
+filename = "asphodel_api-1.4.5+1.21.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZLBHdIxU/versions/9OmUWYvS/asphodel_api-1.4.5%2B1.21.1-fabric.jar"
+hash-format = "sha512"
+hash = "9e58a30df2be9a4a6a6995adb3aa29e74ae6f8790e8ab94d7831068cef10c9b1ee252dd10a450736626c9ad8e04465779ec8411b415c846adc6241c6422f2c36"
+
+[update]
+[update.modrinth]
+mod-id = "ZLBHdIxU"
+version = "9OmUWYvS"

@@ -1,0 +1,13 @@
+name = "Alternate Origin GUI"
+filename = "altorigingui-1.1.5.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ldWHqZwQ/versions/D7KzXus8/altorigingui-1.1.5.jar"
+hash-format = "sha512"
+hash = "11f349b0bc242ec3256dda8b24223243d0768dd7940669984cc6792da05da0d8fff2c8a40c6f845f0df52093294ea55af51197c46b64b4e45854048e561f878a"
+
+[update]
+[update.modrinth]
+mod-id = "ldWHqZwQ"
+version = "D7KzXus8"

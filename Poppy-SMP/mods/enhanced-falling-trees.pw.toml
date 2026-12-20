@@ -1,0 +1,13 @@
+name = "Enhanced Falling Trees"
+filename = "efallingtrees-0.8.0-1.21.1+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UJMd74i4/versions/cjsG45Bi/efallingtrees-0.8.0-1.21.1%2Bfabric.jar"
+hash-format = "sha512"
+hash = "8a9673f1945fe9aecdaa2bc691458a75fd80cf32e728477f19405813d094d1e5150c2bfb5c6d871fc5ce264e647aa25bf0a3825632742a002ad3305bb737fb9b"
+
+[update]
+[update.modrinth]
+mod-id = "UJMd74i4"
+version = "cjsG45Bi"

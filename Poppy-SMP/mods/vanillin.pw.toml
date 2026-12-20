@@ -1,0 +1,8 @@
+name = "vanillin"
+filename = "vanillin-fabric-1.21.1-1.1.4-49.jar"
+side = "both"
+
+[download]
+url = "https://maven.createmod.net/dev/engine-room/vanillin/vanillin-fabric-1.21.1/1.1.4-49/vanillin-fabric-1.21.1-1.1.4-49.jar"
+hash-format = "sha256"
+hash = "689dea4981dce2b78f11cb6a1a31cbe597ba1f12e338f93efb4898b703057077"

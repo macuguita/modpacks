@@ -1,0 +1,13 @@
+name = "Chisel Reborn"
+filename = "chisel-fabric-2.0.1+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4KWv7wbN/versions/65eiEIr5/chisel-fabric-2.0.1%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "b5defd030fb6b4192acde51346dffe3eae0619b457013b503cf43bceac95b5d69cbfd66f03c38e46df1cedafecb443966ae851e8d9a90a0f9aa9e56c1b1cfb3a"
+
+[update]
+[update.modrinth]
+mod-id = "4KWv7wbN"
+version = "65eiEIr5"

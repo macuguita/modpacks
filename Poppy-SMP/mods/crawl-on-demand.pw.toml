@@ -1,0 +1,13 @@
+name = "Crawl on Demand"
+filename = "crawlondemand-1.21-1.21.5-1.2.1+fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wcXLQVhg/versions/99p5Of0D/crawlondemand-1.21-1.21.5-1.2.1%2Bfabric.jar"
+hash-format = "sha512"
+hash = "cc74affdda51b01f58bf2cf128cf9d7a0857d8fd50b88e76a84616b8f3f93a5981e3b07ca90b28e6d1837641b6567ff0d62d23d53a9d944567351216a1df2b51"
+
+[update]
+[update.modrinth]
+mod-id = "wcXLQVhg"
+version = "99p5Of0D"
