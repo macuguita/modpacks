@@ -338,6 +338,11 @@ hash = "6507abf4b8a62f88641ff236e708e940268844f3c717e4c799c4848077b2f0bf"
 metafile = true
 
 [[files]]
+file = "mods/lootr.pw.toml"
+hash = "bf9bc897d01cf9943f1e2fc97c9e73fc2536d88668f8349154160486da219efb"
+metafile = true
+
+[[files]]
 file = "mods/macaws-doors.pw.toml"
 hash = "d493b5164056f1de520b7a41873dc86af406089932ee71bab9d1c01e4747a0b5"
 metafile = true
