@@ -451,6 +451,11 @@ hash = "ad447a2dd2f75a48a4bea59bc2d709a9af427aa7583fede93c8b864a0fe0ac88"
 metafile = true
 
 [[files]]
+file = "mods/poppy-server-utilities.pw.toml"
+hash = "f1261477d04e5c903b131d103c4d4988230f9a4cc79ee39fe2c78df7132e00ce"
+metafile = true
+
+[[files]]
 file = "mods/refined-storage.pw.toml"
 hash = "06af6f61d536f1049960f607ef87c6858480a89ce758007b4e27718a845ed415"
 metafile = true
