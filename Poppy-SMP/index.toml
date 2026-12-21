@@ -319,7 +319,7 @@ metafile = true
 
 [[files]]
 file = "mods/leukocyte.pw.toml"
-hash = "8870264241a2f14c3cc5ec878f9ad4f1adb316290b3d4b769c57fc320ae6b7da"
+hash = "0dc422609b3b4d9c5a5aa14c932b494d924e2d1e9b7043c08d660791ca702836"
 metafile = true
 
 [[files]]
@@ -397,10 +397,6 @@ file = "mods/npc_assembler-fabric-1.0.0-1.21.1.jar"
 hash = "90741c63b72915f468ed535896d54cf98b97fe53051313f59c42f7f6f5969bfe"
 
 [[files]]
-file = "mods/nugies_smp_tweaks-1.0.0.jar"
-hash = "0cad19ea06003ae1ac533694232add171ee2b4e6a17e1a19c252e74a84cf52d0"
-
-[[files]]
 file = "mods/nuit.pw.toml"
 hash = "ec0dbead976b09e8527365105e8bc8283bf4f67462df9f31981025b7ca290b2c"
 metafile = true
@@ -436,11 +432,6 @@ hash = "11993496610f018fd777af45b14a4f3d6748de1f46307aa3d76ff41b7b62b675"
 metafile = true
 
 [[files]]
-file = "mods/plush.pw.toml"
-hash = "919ec1fa6cb41c1f27ad3780bfb70b591795a75a66f3cde5a1afd030a1626fb2"
-metafile = true
-
-[[files]]
 file = "mods/plushie-buddies.pw.toml"
 hash = "e08f8d50ff2f5554bd0a6472e8bc7b1bcdf965bbbf5262d5b84ae0935268a4a8"
 metafile = true
@@ -454,6 +445,10 @@ metafile = true
 file = "mods/poppy-server-utilities.pw.toml"
 hash = "884671dc866c9e45cceb8004880dbaecb8c57f3ec4e512fc6f4861b31170e6e5"
 metafile = true
+
+[[files]]
+file = "mods/poppy_smp_tweaks-1.0.0.jar"
+hash = "735fcd87b2683cb8d02cb5e07527b597f8f8cf7b0261ba7aafc21fec1b1c1ee5"
 
 [[files]]
 file = "mods/refined-storage.pw.toml"
@@ -547,7 +542,7 @@ metafile = true
 
 [[files]]
 file = "mods/universal-shops.pw.toml"
-hash = "13c741610cde8d78a456ed6b8dd321518ae8846927ce3f72f1332291b8440372"
+hash = "57624b72e562b387c0e3c3422b3f4e849b26736260d12580fb0b13714740818d"
 metafile = true
 
 [[files]]
