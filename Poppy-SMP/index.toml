@@ -30,9 +30,8 @@ hash = "d82c180fe5f36366e1d6bc682f5299a7013a105d750233742b0cabead5b47507"
 metafile = true
 
 [[files]]
-file = "mods/assembler-core.pw.toml"
-hash = "368d20f917245aca094daafb2dec205d0bb1d8caad663ba9986dc6f7a517891e"
-metafile = true
+file = "mods/assembler_core-fabric-0.1.6-1.21.1.jar"
+hash = "069fad7b5ae94c9e0e943baf21c210391818be2c0a6eebda52547b6143d40dcd"
 
 [[files]]
 file = "mods/axiom.pw.toml"
@@ -306,7 +305,7 @@ metafile = true
 
 [[files]]
 file = "mods/lets-do-meadow.pw.toml"
-hash = "4ac9f3b5be85f99008940fdab3ae39a2ba2cacb73b503ed9e55f120a8c436f0c"
+hash = "272481d06e5776b0530fbc1d5291886a54e793f236f0e9bb3fc5557354f7bb89"
 metafile = true
 
 [[files]]
@@ -385,9 +384,8 @@ hash = "7ea3b964072c947cf0740d3a1f16903b8c51ab44844462e956ccec794b40c0c3"
 metafile = true
 
 [[files]]
-file = "mods/npc-assembler.pw.toml"
-hash = "90fc35eeb911bd1a3c2affce2bb9e77ae4d337b65f437cb7be9acc64dc598226"
-metafile = true
+file = "mods/npc_assembler-fabric-1.0.0-1.21.1.jar"
+hash = "90741c63b72915f468ed535896d54cf98b97fe53051313f59c42f7f6f5969bfe"
 
 [[files]]
 file = "mods/nugies_smp_tweaks-1.0.0.jar"
