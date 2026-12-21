@@ -1,0 +1,13 @@
+name = "NPC Assembler"
+filename = "npc_assembler-fabric-1.0.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e6238fd006d3af18b4e46b3846f9bd5874aabd44"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10499668
+project-id = 1844300
