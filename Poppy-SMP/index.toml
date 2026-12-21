@@ -448,7 +448,7 @@ metafile = true
 
 [[files]]
 file = "mods/poppy-server-utilities.pw.toml"
-hash = "884671dc866c9e45cceb8004880dbaecb8c57f3ec4e512fc6f4861b31170e6e5"
+hash = "0e60718a97f1c7d654781377ab4d7ea3ef80b399c4828333d5a0297057979ab1"
 metafile = true
 
 [[files]]
