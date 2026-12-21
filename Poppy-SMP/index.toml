@@ -10,6 +10,11 @@ hash = "74a037a3b2d6917aa623951000ee4a6590f7c9ccfe2ce693e4817fe4f9eba6ec"
 metafile = true
 
 [[files]]
+file = "mods/amendments.pw.toml"
+hash = "e289b289750a68b8d68519937154b0c28e4ac94fbe1d8e25b92cbf87fe24c9a5"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "17fc9c6cab5ae0ea6973440f143ad6ffa4e5d373749c80077b631dbbe4df3f3b"
 metafile = true
@@ -50,13 +55,28 @@ hash = "c61f06701276fc9c8475ed79e60c13068c1dfb2cdfda887a4ea68f8cd0482cb6"
 metafile = true
 
 [[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "b949add92d8a4c1890c780d24eb8653bd4be8b54240a3066b89f86683653d743"
+metafile = true
+
+[[files]]
 file = "mods/chisel-reborn.pw.toml"
 hash = "847ac57a212b2ac184d01ed5bb7594543718e16a2a4cadeb01dbd009223c587b"
 metafile = true
 
 [[files]]
+file = "mods/chunky.pw.toml"
+hash = "7fe287ca1bed0ad67f37e62a5816da7b7ae59486102c5e4b7532f0a999444527"
+metafile = true
+
+[[files]]
 file = "mods/cicada.pw.toml"
 hash = "e5196147e561521c5a3ebaea601191e442d252cc8f0a7be8ba8db136f93c44fe"
+metafile = true
+
+[[files]]
+file = "mods/cit-resewn.pw.toml"
+hash = "6d511d91e17e09d36b0b0c7065b07eb604146bc9f3df0fbc932948aaf33aa440"
 metafile = true
 
 [[files]]
@@ -67,6 +87,16 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "fe84e2227c405bf9b735f01f307a01768784b9d49df82a13ecda3d3b6d198507"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "4f97764f3cb4c74f84afbe32cf8a1d2cefecda129c0f1441906562dcb8f2b8cb"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "5b7c3628b06ad141b98458be2b2040ca493c93491e9b6217c7b93f9b5dc02e61"
 metafile = true
 
 [[files]]
@@ -120,6 +150,16 @@ hash = "7c3af12e58a2234edefee6b10d36aa1a3ca74581aabffb713e12b92c67a4019f"
 metafile = true
 
 [[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "582070fa54fe1743a837c0351eee7ea4a79080e647d5438656d372ae9433b272"
+metafile = true
+
+[[files]]
+file = "mods/ebe.pw.toml"
+hash = "b1f89407254a20cde6c60994a6315bd841b7f562669a1d29b436ec97463ff2ae"
+metafile = true
+
+[[files]]
 file = "mods/enderscape.pw.toml"
 hash = "19fad0686ce50d6f894e70cfd3c1302624dd549c818f8ff021624730c0d273f1"
 metafile = true
@@ -130,8 +170,23 @@ hash = "e2464bd9de1e0101771414968a7b00d1583c324d9d12be4195cf85463c8e939d"
 metafile = true
 
 [[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "fec02822084ec2ccfca49958a9e425f4b060e53648af7170bf790a4c62b289a2"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "78616952a07e7a09c80301e2780018183655a248d0a06a51efa75f546c25d16f"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "8651c22a2704dca3eb22bcbf23af6ee5d9da0e115311fa21ffabe955abdced83"
+metafile = true
+
+[[files]]
+file = "mods/esf.pw.toml"
+hash = "0be9cbaa0970983b5162b779a17a3e9da49d010c1458115e60c8f78b89eef707"
 metafile = true
 
 [[files]]
@@ -202,6 +257,11 @@ metafile = true
 [[files]]
 file = "mods/jade.pw.toml"
 hash = "d276f79e5c542cf5690c7e07d46e45c6eb42f482b82f8382f0ea6e7ff7c90076"
+metafile = true
+
+[[files]]
+file = "mods/jamlib.pw.toml"
+hash = "24d8aa01b4dd63ea4e42bb9ed7fed018a0fb4e271f3f78f2492fb07b757050af"
 metafile = true
 
 [[files]]
@@ -315,6 +375,16 @@ hash = "fa1d4ef390cc3fd2b908fdff6ffa6e7c7fc8cf73117d74e00235d5c7be13cc59"
 metafile = true
 
 [[files]]
+file = "mods/no-chat-reports.pw.toml"
+hash = "f3c5cb21ff2e78c7e8cdbd14d1535e6edd464d5a436dbfa4e60b8ea91374674d"
+metafile = true
+
+[[files]]
+file = "mods/no-chat-restrictions.pw.toml"
+hash = "7ea3b964072c947cf0740d3a1f16903b8c51ab44844462e956ccec794b40c0c3"
+metafile = true
+
+[[files]]
 file = "mods/npc-assembler.pw.toml"
 hash = "90fc35eeb911bd1a3c2affce2bb9e77ae4d337b65f437cb7be9acc64dc598226"
 metafile = true
@@ -324,6 +394,11 @@ file = "mods/nugies_smp_tweaks-1.0.0.jar"
 hash = "0cad19ea06003ae1ac533694232add171ee2b4e6a17e1a19c252e74a84cf52d0"
 
 [[files]]
+file = "mods/nuit.pw.toml"
+hash = "ec0dbead976b09e8527365105e8bc8283bf4f67462df9f31981025b7ca290b2c"
+metafile = true
+
+[[files]]
 file = "mods/oh-the-biomes-weve-gone.pw.toml"
 hash = "4b1a7d448e2d50477379c0b766055fffdeb296e1c2e94b532211fb5d845d21e1"
 metafile = true
@@ -331,6 +406,11 @@ metafile = true
 [[files]]
 file = "mods/oh-the-trees-youll-grow.pw.toml"
 hash = "e940842d4d38a1d62998580414a21ed013771bc2eb246356c53d13b372be5d1f"
+metafile = true
+
+[[files]]
+file = "mods/open-parties-and-claims.pw.toml"
+hash = "3482a5bef27871e762045afb4f381b870971e220661678353f77e6b323759ae3"
 metafile = true
 
 [[files]]
@@ -344,6 +424,11 @@ hash = "43b4a9ca9aaac5a16ed067aee92cafaf30d6166d62d7fa851179c6257ed75b59"
 metafile = true
 
 [[files]]
+file = "mods/platform.pw.toml"
+hash = "11993496610f018fd777af45b14a4f3d6748de1f46307aa3d76ff41b7b62b675"
+metafile = true
+
+[[files]]
 file = "mods/plush.pw.toml"
 hash = "919ec1fa6cb41c1f27ad3780bfb70b591795a75a66f3cde5a1afd030a1626fb2"
 metafile = true
@@ -351,6 +436,11 @@ metafile = true
 [[files]]
 file = "mods/plushie-buddies.pw.toml"
 hash = "e08f8d50ff2f5554bd0a6472e8bc7b1bcdf965bbbf5262d5b84ae0935268a4a8"
+metafile = true
+
+[[files]]
+file = "mods/polymorph.pw.toml"
+hash = "ad447a2dd2f75a48a4bea59bc2d709a9af427aa7583fede93c8b864a0fe0ac88"
 metafile = true
 
 [[files]]
@@ -364,6 +454,21 @@ hash = "d22546ad55b555931eb527f163b3564e00c12c7dc8101378b87447dfcc8e0652"
 metafile = true
 
 [[files]]
+file = "mods/rightclickharvest.pw.toml"
+hash = "2a1e47e00aa76764bcd0e9be011ed7fae51a31fcbcca523ed294734f06438150"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "8302da862578554b012b2cfe58a3c1e75b514d09f94d842e7303be41a2157aeb"
+metafile = true
+
+[[files]]
+file = "mods/servercore.pw.toml"
+hash = "794871c20bc24ba3ae5e35225f57b98cc139dddfad27eb525b366f209a95387a"
+metafile = true
+
+[[files]]
 file = "mods/show-me-your-skin.pw.toml"
 hash = "26a06bacc278a6541cdf6a1301210167031cf2398fa3467df7e5b87092afe37f"
 metafile = true
@@ -371,6 +476,11 @@ metafile = true
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "de46d84147e489e654a3627c40bfeaff66af7896fb7b9bc87eb7ea4cccf30a85"
+metafile = true
+
+[[files]]
+file = "mods/smarter-farmers-farmers-replant.pw.toml"
+hash = "c175d28a5ef93b099cb23b5fc90a9821623f088f98e30f0eb0ccda1236f9bb30"
 metafile = true
 
 [[files]]
@@ -386,6 +496,21 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-core-unofficial-fabric-port.pw.toml"
 hash = "693fdc79c18086a2a939b45de97ca918d895d5a4247d2a0bba94bf53661bc705"
+metafile = true
+
+[[files]]
+file = "mods/stackdeobf.pw.toml"
+hash = "b97b297fab12e137c58874ae776402cfa29374c8ff50c9f18ef27442b65336e6"
+metafile = true
+
+[[files]]
+file = "mods/stdrdc.pw.toml"
+hash = "bdc0e693d93143ceb78bb8d96fa72f0ac37c686968c522c71dca8d96444f2d5c"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries-squared.pw.toml"
+hash = "a7861588c61c1bd59bb96c88c5ab760ce8bd626599d142bee05a21480c0f3dca"
 metafile = true
 
 [[files]]
@@ -416,6 +541,11 @@ metafile = true
 [[files]]
 file = "mods/unusual-furniture.pw.toml"
 hash = "f5612a5bd87d17cb8824dfb4e2d17956dc4cad2a528a94415e6b4e77c429ac74"
+metafile = true
+
+[[files]]
+file = "mods/vanillabackport.pw.toml"
+hash = "a17763690bb43a875602809d78127c96482bebd5e4eebdc2889f625cc9460e96"
 metafile = true
 
 [[files]]
