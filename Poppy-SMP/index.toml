@@ -5,6 +5,10 @@ file = "config/mixinblacklist.json"
 hash = "f6280a2a167ddd4754b8bd1484b7f828f81049b88514b443914dbe3a59f822fc"
 
 [[files]]
+file = "config/stackdeobf.json"
+hash = "f2cd32f2ef8936709fa2ca04240e2a0443e0c3d05d64a156d2f66bfba825ecfe"
+
+[[files]]
 file = "mods/altorigingui.pw.toml"
 hash = "74a037a3b2d6917aa623951000ee4a6590f7c9ccfe2ce693e4817fe4f9eba6ec"
 metafile = true
