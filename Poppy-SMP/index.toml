@@ -133,6 +133,11 @@ hash = "e5052e0fcba9af1e3c6c0734829b441bc5a23012108bf203ca01825ca12ff6b1"
 metafile = true
 
 [[files]]
+file = "mods/creeper-spores-fabric.pw.toml"
+hash = "f78ed20d8bc7f7eecd567b8005f88474ff2f8b1bee49572d0c4124c90d8e4f5e"
+metafile = true
+
+[[files]]
 file = "mods/cristel-lib.pw.toml"
 hash = "aa2c192c435e084d54b48ed426e7ebae469d162b636f7dccbd0e68ba8f79764e"
 metafile = true
