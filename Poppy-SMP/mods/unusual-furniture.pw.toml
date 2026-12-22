@@ -1,13 +1,13 @@
 name = "Unusual Furniture"
-filename = "unusual_furniture-2.0.7+1.21.1-fabric.jar"
+filename = "unusual_furniture-fabric-2.1.0+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/MZFE37e3/versions/T7Z3fN6R/unusual_furniture-2.0.7%2B1.21.1-fabric.jar"
+url = "https://cdn.modrinth.com/data/MZFE37e3/versions/CCP2JDFb/unusual_furniture-fabric-2.1.0%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "c257ea39d35d0914ddee9a5b1e0ab34d8af1debcc0cdaee72201ec46dc7411fd80897f8607e2f85bea8ed1233684402b9492193899e20d6ef5855e1d716a6417"
+hash = "b599deb3204846c94f86614f3cf43225e700b4392604d6f846963bf0d217309234e5ba2b3c3481ca8c7c553234d7eaa1ce3f1a3927324dc4517ee2155a948345"
 
 [update]
 [update.modrinth]
 mod-id = "MZFE37e3"
-version = "T7Z3fN6R"
+version = "CCP2JDFb"

@@ -1,13 +1,13 @@
 name = "[Let's Do] Alpine Whispers"
-filename = "letsdo-alpinewhispers-fabric-1.0.5.jar"
+filename = "letsdo-alpinewhispers-fabric-1.0.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/SSPTBIrB/versions/UBHOBoiw/letsdo-alpinewhispers-fabric-1.0.5.jar"
+url = "https://cdn.modrinth.com/data/SSPTBIrB/versions/9GXlwg7m/letsdo-alpinewhispers-fabric-1.0.6.jar"
 hash-format = "sha512"
-hash = "2ab8b60fcccc9f11c393c31c731ddc9ad65832f8375e3069d5013679c6825a79af4fdda68007a25701a2ca5265979e67e4e654907bd354dd492bca31e1bc2438"
+hash = "a585ceece2b5fc765dd218be2c423b360cdf7b57cc0b335aefe86616c86d3ebec2ed70043be03a74fa2232f93266bd67e4900c5e681c324e7372ddbea468daf0"
 
 [update]
 [update.modrinth]
 mod-id = "SSPTBIrB"
-version = "UBHOBoiw"
+version = "9GXlwg7m"
