@@ -243,6 +243,11 @@ hash = "1a30c0b871e7300e6ff3e3e4bc868794d7d2f4f52a8f5ce2541c025eba8e51ea"
 metafile = true
 
 [[files]]
+file = "mods/htm.pw.toml"
+hash = "19e81ed48e862b7c09171ccc8351598d51ba0260b5096d4e551187441d095326"
+metafile = true
+
+[[files]]
 file = "mods/immersive-melodies.pw.toml"
 hash = "bc48378fa5919ed4a38bc549cf006514857d865ebc1239ed2a7fa205ebcdcede"
 metafile = true
@@ -439,6 +444,11 @@ metafile = true
 [[files]]
 file = "mods/platform.pw.toml"
 hash = "11993496610f018fd777af45b14a4f3d6748de1f46307aa3d76ff41b7b62b675"
+metafile = true
+
+[[files]]
+file = "mods/player-roles.pw.toml"
+hash = "8a5aba3664a2dc032adae930977b2d62c0c2f973e874910958880a6fcac60a5e"
 metafile = true
 
 [[files]]
