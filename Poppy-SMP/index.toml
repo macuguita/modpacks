@@ -243,6 +243,10 @@ hash = "1a30c0b871e7300e6ff3e3e4bc868794d7d2f4f52a8f5ce2541c025eba8e51ea"
 metafile = true
 
 [[files]]
+file = "mods/holdingskull-1.0.0+1.21.1.jar"
+hash = "4587a1e46e677d624525968f9e653f47b6121fc85fca86d5618aaa40df8dce1e"
+
+[[files]]
 file = "mods/htm.pw.toml"
 hash = "19e81ed48e862b7c09171ccc8351598d51ba0260b5096d4e551187441d095326"
 metafile = true
@@ -468,7 +472,7 @@ metafile = true
 
 [[files]]
 file = "mods/poppy_smp_tweaks-1.0.0.jar"
-hash = "be5cd317f6c4b8018de0a4fb65f9b5ed451c39d22506de91f3e3d26c066720b2"
+hash = "6c37c6389183e78b318712f1c1b7efd539267610ed723b2b0f62bb803d78a334"
 
 [[files]]
 file = "mods/refined-storage.pw.toml"
