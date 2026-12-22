@@ -1,8 +1,8 @@
 name = "Poppy Server Utilities"
-filename = "poppy-server-utilities-1.0.3.jar"
+filename = "poppy-server-utilities-1.0.4.jar"
 side = "server"
 
 [download]
-url = "https://github.com/macuguita/Poppy-SMP-Website/releases/download/build-3/poppy-server-utilities-1.0.3.jar"
+url = "https://github.com/macuguita/Poppy-SMP-Website/releases/download/build-4/poppy-server-utilities-1.0.4.jar"
 hash-format = "sha256"
-hash = "59698fb2f140d5904e6cd59a92e0dbce0aa5ba8a6aed6990087b57324569ff8a"
+hash = "4d0d2260d8b3ff0327b41421487402a494f5c633c7982136c7e37bd39b5ab741"
