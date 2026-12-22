@@ -458,7 +458,7 @@ metafile = true
 
 [[files]]
 file = "mods/poppy_smp_tweaks-1.0.0.jar"
-hash = "735fcd87b2683cb8d02cb5e07527b597f8f8cf7b0261ba7aafc21fec1b1c1ee5"
+hash = "be5cd317f6c4b8018de0a4fb65f9b5ed451c39d22506de91f3e3d26c066720b2"
 
 [[files]]
 file = "mods/refined-storage.pw.toml"
