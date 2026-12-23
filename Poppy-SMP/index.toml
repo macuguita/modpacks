@@ -500,6 +500,11 @@ hash = "794871c20bc24ba3ae5e35225f57b98cc139dddfad27eb525b366f209a95387a"
 metafile = true
 
 [[files]]
+file = "mods/show-me-what-you-got-port.pw.toml"
+hash = "1b0f844d4d66573203db8b898b25bbe9ad0c61a6f850db0ea6a4b20497fc9083"
+metafile = true
+
+[[files]]
 file = "mods/show-me-your-skin.pw.toml"
 hash = "26a06bacc278a6541cdf6a1301210167031cf2398fa3467df7e5b87092afe37f"
 metafile = true
