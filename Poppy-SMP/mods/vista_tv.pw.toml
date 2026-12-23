@@ -1,13 +1,13 @@
 name = "vista"
-filename = "vista-1.21.1-7.0.0-fabric.jar"
+filename = "vista-1.21.1-7.1.1-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/zuARv1N7/versions/fFfFpzib/vista-1.21.1-7.0.0-fabric.jar"
+url = "https://cdn.modrinth.com/data/zuARv1N7/versions/mTPcrBKe/vista-1.21.1-7.1.1-fabric.jar"
 hash-format = "sha512"
-hash = "e67dbe9e8fdcf64dabd05a8abf046e5b7c10ec68336c85de6c4ccf38cefa0ed698a3024d2337b49f02618e18e2080aef1852aacfb7e026518a6a74ef4509bb2c"
+hash = "2accfb60a3064ca24dcc05198e6a1c7a542337d1c42c3e8a739432493cdf7649576047face928fcd0fc19457adf8343c9f8467b347326af64707a4bb966d427b"
 
 [update]
 [update.modrinth]
 mod-id = "zuARv1N7"
-version = "fFfFpzib"
+version = "mTPcrBKe"

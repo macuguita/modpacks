@@ -313,7 +313,7 @@ metafile = true
 
 [[files]]
 file = "mods/lets-do-foundation.pw.toml"
-hash = "36182855a5e11f3fb9544eaf58c5235da7a7162c9938677b33fe4952b0c6e211"
+hash = "18241671734fcb1acecc561b3120da5c14cc41b969b1bf3f5a42d6bb67443616"
 metafile = true
 
 [[files]]
@@ -398,7 +398,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "fa1d4ef390cc3fd2b908fdff6ffa6e7c7fc8cf73117d74e00235d5c7be13cc59"
+hash = "1ac90fc08b4fb3e08126988ab5058c013c0b1360993d25d489a572b319a74233"
 metafile = true
 
 [[files]]
@@ -476,7 +476,7 @@ hash = "681b27459b2177d7b52de062471c1bfd05a5471642ca780a80b7993a49612900"
 
 [[files]]
 file = "mods/refined-storage.pw.toml"
-hash = "06af6f61d536f1049960f607ef87c6858480a89ce758007b4e27718a845ed415"
+hash = "632dcd2d79d86b34c8dabb376859a6f17b509ef2303fa2b41f191e66f163447e"
 metafile = true
 
 [[files]]
@@ -576,7 +576,7 @@ metafile = true
 
 [[files]]
 file = "mods/unusual-furniture.pw.toml"
-hash = "19994fce8339552605bd36cd111f86a1b0b8c96237e8548deb600fc9077b9fba"
+hash = "87d3cfff75d2371bc82f6b082c5ddb6778a3d28854f16570dda42ebebd3ad8fa"
 metafile = true
 
 [[files]]
@@ -591,7 +591,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
-hash = "b8cc545d43769589e6bd2c0140d6c4df1b4b0eaa56d99dc163ff098b343b654b"
+hash = "adeaabc42c475644ffde5fc2e9556f60eac0339934316a3f60c728a14570ad8f"
 metafile = true
 
 [[files]]
