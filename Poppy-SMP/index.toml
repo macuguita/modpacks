@@ -34,8 +34,9 @@ hash = "53953e4c3a8944bf2bcf04c3dd50594bd8a01e1ea142490be0064be5c2e15079"
 metafile = true
 
 [[files]]
-file = "mods/assembler_core-fabric-0.1.6-1.21.1.jar"
-hash = "069fad7b5ae94c9e0e943baf21c210391818be2c0a6eebda52547b6143d40dcd"
+file = "mods/assembler-core.pw.toml"
+hash = "29c6b0fa0ec4afbd6cf456f9bf3021155cbe840516f43103b513891f68ca11ef"
+metafile = true
 
 [[files]]
 file = "mods/axiom.pw.toml"
@@ -412,8 +413,9 @@ hash = "7ea3b964072c947cf0740d3a1f16903b8c51ab44844462e956ccec794b40c0c3"
 metafile = true
 
 [[files]]
-file = "mods/npc_assembler-fabric-1.0.0-1.21.1.jar"
-hash = "90741c63b72915f468ed535896d54cf98b97fe53051313f59c42f7f6f5969bfe"
+file = "mods/npc-assembler.pw.toml"
+hash = "33fdc0f059dd7af8442dec72d4bbe9efe371fa4198ec06a7b4eaccb0c3ae1662"
+metafile = true
 
 [[files]]
 file = "mods/nuit.pw.toml"
