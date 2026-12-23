@@ -412,8 +412,8 @@ hash = "7ea3b964072c947cf0740d3a1f16903b8c51ab44844462e956ccec794b40c0c3"
 metafile = true
 
 [[files]]
-file = "mods/npc_assembler-fabric-1.1.0+26.1.2.jar"
-hash = "29365109019728997aa8b84cb56647c2c1066397697545f83ee3108e819accc1"
+file = "mods/npc_assembler-fabric-1.1.0+1.21.1.jar"
+hash = "bd325afe4b54a43b3e93f662c33ec5023686876304401ec23d5dd9e25bf6bb2c"
 
 [[files]]
 file = "mods/nuit.pw.toml"
