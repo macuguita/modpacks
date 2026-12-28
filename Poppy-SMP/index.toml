@@ -585,9 +585,8 @@ hash = "a17763690bb43a875602809d78127c96482bebd5e4eebdc2889f625cc9460e96"
 metafile = true
 
 [[files]]
-file = "mods/vanillin.pw.toml"
-hash = "bd1bc0607ce5dd85a0c2919ef506d0ef49ba9830accdc9f368609333ac987593"
-metafile = true
+file = "mods/vanillin-fabric-1.21.1-1.1.4-49.jar"
+hash = "689dea4981dce2b78f11cb6a1a31cbe597ba1f12e338f93efb4898b703057077"
 
 [[files]]
 file = "mods/vista_tv.pw.toml"
