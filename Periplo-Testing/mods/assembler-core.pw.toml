@@ -1,0 +1,13 @@
+name = "Assembler Core"
+filename = "assembler_core-fabric-1.0.1-26.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5c18c9552f7bf3238df8d8244ae3a8cd4181f6db"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10552733
+project-id = 1886780

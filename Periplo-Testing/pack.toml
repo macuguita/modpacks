@@ -1,0 +1,13 @@
+name = "Periplo testing"
+author = "macuguita"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "29ee71a20490ee4c9b92ab9c326ed4dc42e789e8a6502d325f6edd01f76fb573"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.1.2"

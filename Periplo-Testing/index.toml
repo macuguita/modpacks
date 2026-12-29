@@ -1,0 +1,20 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/assembler-core.pw.toml"
+hash = "2d39b344cdfcb0f11a0edcd5aaf17bcd7a109ecb35c9d466ef6111ccb6209fd6"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "51cde927440dec33cf1606b1bf6280b528b6e3232d3a2d85496015cf6d44b076"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
+metafile = true
+
+[[files]]
+file = "mods/periplo-fabric-0.1.0+26.1.2.jar"
+hash = "ed7ea83ae13ffda0d5f0bcaddc4b00beb9e0f3dc9b5b312270687a5cf16ae327"
